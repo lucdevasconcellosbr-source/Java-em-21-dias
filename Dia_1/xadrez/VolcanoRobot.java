@@ -26,6 +26,7 @@ public class VolcanoRobot {
 
     public static void main(String[] args){
         VolcanoRobot dante = new VolcanoRobot();
+        System.out.println("---Dante---");
         dante.status = "Explorando";
         dante.speed = 2;
         dante.temperatura = 510;
@@ -42,6 +43,7 @@ public class VolcanoRobot {
         dante.showAttributes();
 
         VolcanoRobot virgil = new VolcanoRobot();
+        System.out.println("---Virgil---");
         virgil.status = "Defendendo a base";
         virgil.speed = 1;
         virgil.temperatura = 300;
